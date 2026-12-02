@@ -1,0 +1,196 @@
+{
+  "titoloSito": "Abellinum",
+  "sottotitolo": "Esplora l'antica città attraverso i secoli",
+  "introduzione": {
+    "titolo": "Benvenuto ad Abellinum",
+    "testo": "Stai per iniziare un viaggio nel tempo tra i resti dell'antica città romana. Lungo il percorso troverai i pannelli didattici con i codici QR: scansionali per scoprire le storie dei monumenti, rispondere ai quiz e conquistare tutte e 10 le medaglie!",
+    "testoPulsante": "Avanti →"
+  },
+  "tappe": [
+    {
+      "id": "tappa-1",
+      "numero": 1,
+      "epoca": "Epoca romana",
+      "titolo": "La storia",
+      "immagine": "assets/tappa1.jpg",
+      "audio": "",
+      "testo": "Prima dei Romani, questa collina ospitava già un antico santuario e possenti mura in tufo. Grazie alla sua posizione strategica tra il fiume Sabato e il torrente Rigatore, i Romani fondarono qui la colonia di Abellinum in età graccana (fine II secolo a.C.), ridisegnando le campagne a scacchiera e collegandola alle grandi strade dell'Impero. Con l'imperatore Augusto la città raggiunse il suo massimo splendore, arricchendosi di anfiteatro, terme e del grande acquedotto.",
+      "quiz": {
+        "domanda": "In quale periodo storico i Romani fondarono la colonia di Abellinum?",
+        "opzioni": ["Durante la Prima Guerra Punica", "Nel Medioevo", "In età graccana", "In età augustea"],
+        "corretta": 2,
+        "spiegazione": "Esatto! La colonia romana di Abellinum fu fondata in età graccana, sfruttando la posizione strategica della civita."
+      }
+    },
+    {
+      "id": "tappa-2",
+      "numero": 2,
+      "epoca": "Epoca sannita",
+      "titolo": "Le mura",
+      "immagine": "assets/tappa2.jpg",
+      "audio": "",
+      "testo": "Prima ancora che arrivassero i Romani, questa collina era difesa dai Sanniti Irpini, l'antico e fiero popolo da cui prende il nome la nostra Irpinia. Guardando tra la vegetazione, proprio al di sotto delle mura romane, si intravedono ancora i resti delle loro possenti mura sannitiche, risalenti al III secolo a.C. Costruite con grandi blocchi squadrati di tufo (opus quadratum), queste fortificazioni servivano a proteggere l'abitato dagli attacchi di Roma durante le dure guerre sannitiche.",
+      "quiz": {
+        "domanda": "Quale antico popolo costruì le possenti mura in blocchi di tufo visibili sotto quelle romane?",
+        "opzioni": ["I sanniti", "I greci", "Gli etruschi", "I messapi"],
+        "corretta": 0,
+        "spiegazione": "Esatto! Sono le mura costruite dai Sanniti Irpini nel III secolo a.C. con grandi blocchi di tufo (opus quadratum) per difendere la collina durante le guerre sannitiche contro Roma."
+      }
+    },
+    {
+      "id": "tappa-3",
+      "numero": 3,
+      "epoca": "Età romana",
+      "titolo": "La strada",
+      "immagine": "assets/tappa3.jpg",
+      "audio": "",
+      "testo": "Le città romane erano progettate come una scacchiera ordinata di strade lastricate: i decumani e i cardini. Proprio davanti all'ingresso della grande domus di Abellinum correva un decumano pavimentato con basoli di calcare e affiancato da un marciapiede, sul quale si aprivano le quattro botteghe della domus. Lungo il lato orientale passava invece un cardine secondario. Quando in età tardoantica la città iniziò a spopolarsi e le strade non vennero più riparate, alcuni basoli furono persino riutilizzati come gradini all'interno delle botteghe vicine!",
+      "quiz": {
+        "domanda": "Come si chiamava la strada lastricata su cui si affacciavano l'ingresso principale della domus?",
+        "opzioni": ["Peristilio", "Cardine", "Tratturo", "Decumano"],
+        "corretta": 3,
+        "spiegazione": "Esatto! Era il decumano, pavimentato con grandi basoli di calcare e dotato di marciapiede, sul quale si aprivano sia l'ingresso della domus sia le quattro botteghe."
+      }
+    },
+    {
+      "id": "tappa-4",
+      "numero": 4,
+      "epoca": "Età romana",
+      "titolo": "Le tabernae",
+      "immagine": "assets/tappa4.jpg",
+      "audio": "",
+      "testo": "Ai lati dell'ingresso principale della domus si aprivano quattro ambienti indipendenti, due per lato: erano le tabernae, le antiche botteghe romane. In origine non comunicavano con l'interno della casa, ma avevano un'ampia apertura rivolta direttamente sul marciapiede del decumano per attirare i passanti ed esporre le merci. Sopra le botteghe poteva esserci anche un piccolo piano superiore usato come magazzino o abitazione. Osservando a terra gli ingressi, si notano ancora le soglie in calcare con un solco centrale: era il binario in cui scorrevano le assi di legno per chiudere il negozio la sera.",
+      "quiz": {
+        "domanda": "A cosa servivano le tabernae che si aprivano ai lati dell'ingresso della domus?",
+        "opzioni": [
+          "Erano le camere da letto riservate agli ospiti più importanti",
+          "Erano botteghe aperte sulla strada per mostrare e vendere merci ai passanti",
+          "Erano piccole terme private per la famiglia del proprietario",
+          "Erano i locali in cui si custodivano le statue degli dei della casa"
+        ],
+        "corretta": 1,
+        "spiegazione": "Esatto! Le tabernae erano botteghe indipendenti dall'abitazione, dotate di ampie aperture sul marciapiede del decumano per attirare i clienti ed esporre le merci."
+      }
+    },
+    {
+      "id": "tappa-5",
+      "numero": 5,
+      "epoca": "Età augustea",
+      "titolo": "La domus",
+      "immagine": "assets/tappa5.jpg",
+      "audio": "",
+      "testo": "Questa grande residenza urbana, nata in età tardo-repubblicana e ampliata in età augustea fino a occupare gran parte di un isolato, mostra tutta la ricchezza di chi vi abitava. Ma come fanno gli archeologi a sapere chi era il padrone di casa? Vicino alla piscina del giardino interno è stato ritrovato un sigillo in bronzo con inciso il nome di Marcus Vipsanius Primigenius. La cosa più sorprendente è che era un liberto, cioè un ex schiavo di Agrippa: la sua casa dimostra quanto prestigio e ricchezza si potessero raggiungere nella colonia romana di Abellinum!",
+      "quiz": {
+        "domanda": "Chi era il probabile proprietario di questa lussuosa domus, scoperto grazie a un sigillo in bronzo?",
+        "opzioni": [
+          "Agrippa, braccio destro di Augusto",
+          "L'imperatore Augusto in persona",
+          "Marcus Vipsanius Primigenius, un ricco liberto di Agrippa",
+          "Un comandante sannita vissuto prima dei Romani"
+        ],
+        "corretta": 2,
+        "spiegazione": "Esatto! Il sigillo in bronzo ritrovato vicino alla piscina del peristilio porta il nome di Marcus Vipsanius Primigenius, un liberto di Agrippa capace di permettersi una delle dimore più grandi della città."
+      }
+    },
+    {
+      "id": "tappa-6",
+      "numero": 6,
+      "epoca": "Età romana",
+      "titolo": "L'ingresso: vestibulum e fauces",
+      "immagine": "assets/tappa6.jpg",
+      "audio": "",
+      "testo": "A differenza delle ampie botteghe aperte a tutti, l'ingresso della domus era uno stretto corridoio diviso in due parti: il vestibulum, affacciato sul marciapiede, e le fauces, separate da una grande soglia in calcare bianco lunga due metri dove poggiava il portone. Entrare in casa era un privilegio riservato solo agli invitati! Addossata al muro orientale del vestibulum si trova ancora una panchina in blocchi di tufo giallo: qui si sedevano i clientes, cioè i cittadini che ogni mattina aspettavano pazientemente il proprio turno per salutare e rendere omaggio al padrone di casa.",
+      "quiz": {
+        "domanda": "A cosa serviva la panchina in blocchi di tufo giallo posizionata all'ingresso della domus?",
+        "opzioni": [
+          "A far sedere i clientes in attesa di salutare il padrone di casa",
+          "A esporre le merci delle botteghe vicine",
+          "A raccogliere l'acqua piovana che scendeva dal tetto",
+          "A far riposare i cavalli dei viaggiatori di passaggio"
+        ],
+        "corretta": 0,
+        "spiegazione": "Esatto! Lungo il muro orientale del vestibulum i clientes aspettavano seduti sulla panchina di tufo il momento della salutatio, il rito mattutino di omaggio al dominus."
+      }
+    },
+    {
+      "id": "tappa-7",
+      "numero": 7,
+      "epoca": "Età tardo-repubblicana",
+      "titolo": "L'atrio e l'impluvium",
+      "immagine": "assets/tappa7.jpg",
+      "audio": "",
+      "testo": "Superato lo stretto ingresso, ci si trovava subito nell'atrio, il cuore più antico della domus dove il padrone di casa accoglieva gli ospiti e i clienti. Poiché le case romane avevano pochissime finestre verso l'esterno, il tetto dell'atrio aveva una grande apertura centrale: da lì entrava la luce del sole per illuminare le stanze e scendeva l'acqua piovana, raccolta nella vasca al centro chiamata impluvium, un tempo rivestita di marmo. Attorno alla vasca furono poi aggiunte quattro colonne in mattoni ricoperte di intonaco bianco scanalato per imitare il marmo!",
+      "quiz": {
+        "domanda": "A cosa serviva la vasca quadrangolare (impluvium) al centro dell'atrio?",
+        "opzioni": [
+          "A fare il bagno caldo come nelle terme pubbliche",
+          "A cuocere i cibi durante i grandi banchetti estivi",
+          "A conservare le anfore di vino delle botteghe vicine",
+          "A raccogliere l'acqua piovana che scendeva dall'apertura del tetto"
+        ],
+        "corretta": 3,
+        "spiegazione": "Esatto! L'impluvium raccoglieva l'acqua piovana che entrava dal tetto aperto (compluvium), il quale serviva anche a illuminare l'interno della casa."
+      }
+    },
+    {
+      "id": "tappa-8",
+      "numero": 8,
+      "epoca": "Età imperiale",
+      "titolo": "Le terme private",
+      "immagine": "assets/tappa8.jpg",
+      "audio": "",
+      "testo": "La domus, in una fase successiva alla sua costruzione, venne dotata persino di un piccolo impianto termale privato riscaldato! Il funzionamento era davvero ingegnoso: nella stanza accanto, quella delle cucine, un focolare scaldava l'aria e una caldaia. Attraverso una piccola apertura nel muro, l'aria bollente scorreva sotto il pavimento, che era sostenuto da pilastrini chiamati suspensurae, e saliva anche dentro le pareti grazie a speciali tubi in terracotta detti tubuli. Un vero riscaldamento a pavimento dell'antica Roma!",
+      "quiz": {
+        "domanda": "Come veniva riscaldato l'ambiente termale privato della domus?",
+        "opzioni": [
+          "Accendendo grandi falò direttamente al centro della stanza",
+          "Con aria calda che scorreva sotto il pavimento rialzato (suspensurae) e dentro tubi nelle pareti",
+          "Portando secchi di acqua bollente dalla fontana pubblica",
+          "Sfruttando una sorgente vulcanica naturale sotto la casa"
+        ],
+        "corretta": 1,
+        "spiegazione": "Esatto! L'aria calda prodotta dal focolare vicino passava sotto il pavimento sostenuto dalle suspensurae e saliva lungo le pareti grazie ai tubuli in terracotta."
+      }
+    },
+    {
+      "id": "tappa-9",
+      "numero": 9,
+      "epoca": "Età augustea",
+      "titolo": "Il peristilio e la piscina",
+      "immagine": "assets/tappa9.jpg",
+      "audio": "",
+      "testo": "In età augustea la domus divenne ancora più grande: il proprietario abbatté la parete di fondo del tablino e aggiunse questo immenso giardino circondato da colonne, chiamato peristilio. Le colonne erano in muratura, ma rivestite di intonaco rosso in basso e bianco scanalato in alto per sembrare vero marmo! Tra una colonna e l'altra crescevano piante e fiori. Qui potevano entrare solo gli ospiti più fidati per passeggiare o partecipare ai banchetti. Un canale scavato nel tufo correva lungo il giardino per raccogliere l'acqua piovana e portarla nella grande piscina rettangolare, la natatio.",
+      "quiz": {
+        "domanda": "Quale grande elemento spettacolare si trovava sul lato settentrionale del giardino del peristilio?",
+        "opzioni": [
+          "Una grande piscina rettangolare (natatio) alimentata da un canale per l'acqua piovana",
+          "Un piccolo anfiteatro privato per i gladiatori",
+          "Una torre di avvistamento alta tre piani",
+          "Un forno pubblico per cuocere il pane della città"
+        ],
+        "corretta": 0,
+        "spiegazione": "Esatto! Lungo il lato nord del peristilio si apriva una grande natatio lunga 10 metri con gradini in calcare, collegata a un canale in tufo che raccoglieva l'acqua piovana del portico."
+      }
+    },
+    {
+      "id": "tappa-10",
+      "numero": 10,
+      "epoca": "Età augustea",
+      "titolo": "Il triclinio",
+      "immagine": "assets/tappa10.jpg",
+      "audio": "",
+      "testo": "In fondo al peristilio, proprio in asse con la grande piscina, si apriva la sala più spettacolare e lussuosa dell'intera domus, usata probabilmente come grande sala per i banchetti. Persino le colonne del portico davanti all'ingresso erano più distanziate tra loro per offrire una vista perfetta! Per entrare si superava una soglia monumentale composta da quattro grandi lastre di marmo. All'interno tutto brillava: le pareti erano rivestite di lastre marmoree e stucchi dipinti, mentre il pavimento era realizzato in opus sectile, una tecnica pregiatissima fatta di tessere di marmo colorato tagliate con precisione.",
+      "quiz": {
+        "domanda": "Con quale pregiata tecnica era decorato il pavimento della grande sala in fondo al peristilio?",
+        "opzioni": [
+          "Terra battuta mista a sabbia di tufo",
+          "Semplici basoli di calcare presi dalla strada vicina",
+          "Opus sectile, composto da tessere di marmo di diverse sfumature",
+          "Mattoni disposti a spina di pesce senza decorazioni"
+        ],
+        "corretta": 2,
+        "spiegazione": "Esatto! La sala più ricca della domus aveva un pavimento in opus sectile con tessere di marmo colorato, oltre a una grande soglia e pareti rivestite di lastre marmoree."
+      }
+    }
+  ]
+}
